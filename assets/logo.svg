@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11214B"/><stop offset="0.55" stop-color="#0A1533"/><stop offset="1" stop-color="#050B1E"/></linearGradient>
+<radialGradient id="gt" cx="0.06" cy="0.94" r="0.8"><stop offset="0" stop-color="#46AFB9" stop-opacity="0.45"/><stop offset="1" stop-color="#46AFB9" stop-opacity="0"/></radialGradient>
+<linearGradient id="lit" gradientUnits="userSpaceOnUse" x1="512" y1="0" x2="820" y2="1024"><stop offset="0" stop-color="#F2FCFF"/><stop offset="0.5" stop-color="#9FE3E8"/><stop offset="1" stop-color="#4E95E3"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.15"/></linearGradient>
+<clipPath id="sq"><rect x="0" y="0" width="1024" height="1024" rx="228"/></clipPath>
+</defs>
+<rect x="0" y="0" width="1024" height="1024" rx="228" fill="url(#bg)"/>
+<rect x="0" y="0" width="1024" height="1024" rx="228" fill="url(#gt)"/>
+<rect x="512" y="0" width="512" height="1024" fill="url(#lit)" clip-path="url(#sq)"/>
+<rect x="508" y="0" width="4" height="1024" fill="url(#edge)" clip-path="url(#sq)"/>
+<polygon points="286,806 384,806 530,232 512,232" fill="url(#lit)"/>
+<polygon points="640,806 738,806 512,232 494,232" fill="#0A1533"/>
+<polygon points="494,232 530,232 512,206" fill="#FFFFFF"/>
+<rect x="250" y="588" width="262" height="30" fill="url(#lit)"/>
+<rect x="512" y="588" width="262" height="30" fill="#0A1533"/>
+<rect x="6" y="6" width="1012" height="1012" rx="223" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="4"/></svg>
