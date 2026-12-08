@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Asah Edit: editing for church media teams, in development</title>
-<meta name="description" content="Asah Edit is the editing app in the Asah Pro family, made for church media teams and built to sit alongside Asah Stage. Join the list to hear first.">
+<title>Asah Edit: from one idea to a finished edit. Coming autumn 2027</title>
+<meta name="description" content="Asah Edit writes the script, adds the voiceover and music, and cuts the video from a single prompt. Copy the style of any edit, match any colour grade, and export an MP4 or an editor project. Coming autumn 2027.">
 <meta name="theme-color" content="#0A0A0E">
 <link rel="canonical" href="https://asahpro.com/edit/">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
@@ -12,11 +12,33 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Asah Pro">
 <meta property="og:url" content="https://asahpro.com/edit/">
-<meta property="og:title" content="Asah Edit is in development">
-<meta property="og:description" content="The editing app in the Asah Pro family. Join the list to hear first.">
-<meta property="og:image" content="https://asahpro.com/assets/icon.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:title" content="Asah Edit: from one idea to a finished edit">
+<meta property="og:description" content="Script, voiceover, music and edit from a single prompt. Coming autumn 2027.">
+<meta property="og:image" content="https://asahpro.com/assets/img/edit-create.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/site.css">
+<style>
+  .p-edit .ticks li::before { background-color: rgba(200,166,255,0.14); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23C8A6FF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+  .p-edit .shot { box-shadow: 0 50px 120px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.08) inset, 0 0 140px rgba(155,123,255,0.2); }
+  .p-edit .btn-primary { background: linear-gradient(180deg, #DCCBFF, #A88BFF); color: #160D33; box-shadow: inset 0 1px 0 rgba(255,255,255,0.5), 0 8px 26px rgba(155,123,255,0.35); }
+  .p-edit .band { background: radial-gradient(80% 120% at 50% 0%, rgba(155,123,255,0.25), transparent 70%), var(--glass); }
+  .p-edit .t-ic { background: rgba(155,123,255,0.16); border-color: rgba(155,123,255,0.35); }
+  .p-edit .t-ic svg { stroke: var(--edit); }
+  .styles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .style { overflow: hidden; padding: 0; }
+  .style .sw { height: 120px; }
+  .style div.t { padding: 16px 18px 20px; }
+  .style h3 { margin: 0 0 4px; font-size: 20px; }
+  .style p { margin: 0; color: var(--ink2); font-size: 14px; }
+  .mix { margin-top: 18px; color: var(--ink2); text-align: center; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; counter-reset: s; }
+  .steps .card { padding: 22px; }
+  .steps .n { font-size: 13px; font-weight: 700; color: var(--edit); letter-spacing: .08em; }
+  .steps h3 { margin: 6px 0 4px; font-size: 18px; }
+  .steps p { margin: 0; color: var(--ink2); font-size: 14.5px; }
+  @media (max-width: 900px) { .styles { grid-template-columns: repeat(2, 1fr); } .steps { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .styles, .steps { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body class="p-edit">
 <a class="skip" href="#main">Skip to content</a>
@@ -35,36 +57,104 @@
   <div class="wrap">
     <div class="hero">
       <div class="app-ic edit-ic" aria-hidden="true" style="margin:0 auto 22px"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 15h18M8 15v4M15 15v4M10 8.5l4 2-4 2z"/></svg></div>
-      <span class="pill violet"><i aria-hidden="true"></i>In development</span>
-      <h1>Asah Edit. <em>Coming soon.</em></h1>
-      <p class="lede">Asah Edit is the editing app in the Asah family, made for church media teams and built to sit alongside Asah Stage. We'll share more before launch.</p>
+      <span class="pill violet"><i aria-hidden="true"></i>Coming autumn 2027</span>
+      <h1>From one idea <em>to a finished edit.</em></h1>
+      <p class="lede">Tell Asah Edit what you want to make. It writes the script, adds the voiceover and music, and cuts the video. Then you make it yours.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/?app=edit#signup">Hear about Asah Edit first</a>
-        <a class="btn btn-ghost" href="/stage/">Meet Asah Stage</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
       </div>
+      <div class="shot"><img src="/assets/img/edit-create.jpg" alt="Design preview of Asah Edit: a prompt and progress steps on the left, the video with captions in the middle, and a timeline with captions, video, voiceover and music tracks" width="1600" height="1000"></div>
+      <p class="launch-note">Design preview. The finished app may look different.</p>
     </div>
   </div>
 
+  <section id="how">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow violet">Automatic editing</p>
+        <h2>One prompt. <em class="violet">The whole edit.</em></h2>
+        <p class="sub">Every edit starts with a script, so the story holds together from the first shot to the last.</p>
+      </div>
+      <div class="steps">
+        <div class="card"><span class="n">01</span><h3>Script</h3><p>Give it a topic or a prompt and it writes the script.</p></div>
+        <div class="card"><span class="n">02</span><h3>Voiceover</h3><p>An AI voice reads it, or upload a voice note and use your own.</p></div>
+        <div class="card"><span class="n">03</span><h3>Music</h3><p>A relaxed lofi hip hop bed by default, or pick your own.</p></div>
+        <div class="card"><span class="n">04</span><h3>Edit</h3><p>Shots, cuts, captions and transitions, timed to the voice and the beat.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap feature">
+      <div>
+        <p class="eyebrow violet">Edit copier</p>
+        <h2>Copy the feel of any edit.</h2>
+        <p>Show Asah Edit an edit you love and it picks up how it's made, then cuts your footage the same way. The aim is an edit that feels made by a person, not a machine.</p>
+        <ul class="ticks">
+          <li>Pacing and the rhythm of the cuts</li>
+          <li>Shot choices and how the story builds</li>
+          <li>Zooms, speed ramps and transitions</li>
+          <li>Text and caption style</li>
+        </ul>
+      </div>
+      <div class="media"><img src="/assets/img/edit-timeline.jpg" alt="Design preview of the Asah Edit timeline: captions, 24 video shots, voiceover and music tracks" loading="lazy" width="1270" height="250"></div>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
-      <div class="family">
-        <div class="card prod edit" style="min-height:0">
-          <h3>Part of the family</h3>
-          <p class="p-tag">Made by the same team as Asah Stage and designed to work alongside it.</p>
-        </div>
-        <div class="card prod edit" style="min-height:0">
-          <h3>Shaped by media teams</h3>
-          <p class="p-tag">Tell us what you edit each week and what slows you down. Your answers shape what Asah Edit does first. <a data-contact data-show-address href="#">Email us</a>.</p>
-        </div>
+      <div class="center">
+        <p class="eyebrow violet">Styles</p>
+        <h2>Pick a feeling. Or mix them.</h2>
+        <p class="sub">Each style sets the pace, the look and the energy. Say "vlog" or "story" in your prompt and Asah Edit chooses for you.</p>
+      </div>
+      <div class="styles">
+        <div class="card style"><div class="sw" style="background:linear-gradient(135deg,#9FB7C9,#E6E1D6)"></div><div class="t"><h3>Breath</h3><p>Slow and open, with room to breathe.</p></div></div>
+        <div class="card style"><div class="sw" style="background:linear-gradient(135deg,#F2A65A,#FFD9A0)"></div><div class="t"><h3>Glow</h3><p>Warm, soft and hopeful.</p></div></div>
+        <div class="card style"><div class="sw" style="background:linear-gradient(135deg,#0F1A24,#3B4A5A)"></div><div class="t"><h3>Shadow</h3><p>Moody and high contrast.</p></div></div>
+        <div class="card style"><div class="sw" style="background:linear-gradient(135deg,#2B1D12,#B0743A)"></div><div class="t"><h3>Saga</h3><p>Big, cinematic storytelling.</p></div></div>
+        <div class="card style"><div class="sw" style="background:linear-gradient(135deg,#C8243A,#FF8A3D)"></div><div class="t"><h3>Rush</h3><p>Fast cuts and speed ramps.</p></div></div>
+      </div>
+      <p class="mix">Anything can happen in film: mix two styles and see what you get.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap feature flip">
+      <div>
+        <p class="eyebrow violet">Colour</p>
+        <h2>Match any look.</h2>
+        <p>Pick a frame whose colour you love and Asah Edit grades your footage to match it. Keep the look and use it again.</p>
+        <ul class="ticks">
+          <li>Copy the grade from any reference frame</li>
+          <li>Apply it to one shot or the whole edit</li>
+          <li>Save it as a LUT for your editing software</li>
+        </ul>
+      </div>
+      <div class="media"><img src="/assets/img/edit-colour.jpg" alt="Design preview of Asah Edit's colour screen: a reference frame beside your shot matched to it, with scopes and a Save LUT button" loading="lazy" width="1600" height="1000"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow violet">And more</p>
+        <h2>Built for real projects.</h2>
+      </div>
+      <div class="tiles">
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="8" height="6" rx="1"/><rect x="13" y="6" width="8" height="6" rx="1"/><path d="M5 16h14M5 19h9"/></svg></div><h3>Interview mode</h3><p>Multicam interviews cut for you. Shoot in 4K, cut in 1080p, and close-ups stay sharp.</p></div>
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg></div><h3>Render to MP4</h3><p>Export the finished video straight from the app.</p></div>
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h6l2 2h8v12H4z"/></svg></div><h3>Keep editing anywhere</h3><p>Save a project for DaVinci Resolve, Final Cut Pro or Premiere Pro and fine-tune it there.</p></div>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <div class="band" style="background:radial-gradient(80% 120% at 50% 0%, rgba(155,123,255,0.25), transparent 70%), var(--glass)">
+      <div class="band">
         <h2>Be the first to try it.</h2>
-        <p>Join the list, tick Asah Edit, and we'll tell you as soon as there's something to try.</p>
+        <p>Asah Edit is coming in autumn 2027, starting on Mac. Join the list, tick Asah Edit, and we'll tell you as soon as there's something to try.</p>
         <div class="hero-actions"><a class="btn btn-primary" href="/?app=edit#signup">Join the list</a></div>
       </div>
     </div>
