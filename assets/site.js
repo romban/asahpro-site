@@ -5,7 +5,7 @@
 // The first sign-up sends a one-time "Activate form" email there; click it once and sign-ups start arriving.
 const SIGNUP_ENDPOINT = "https://formsubmit.co/ajax/feedback@asahpro.com";
 // Launch moment for the countdown. Change it here if the date moves. Empty hides the countdown.
-const LAUNCH_DATE = "2027-03-01T09:00:00+00:00";
+const LAUNCH_DATE = "2027-05-01T09:00:00+01:00";
 // Address for "Contact us" links.
 const CONTACT_EMAIL = "feedback@asahpro.com";
 /* ====================== */
@@ -16,7 +16,7 @@ document.querySelectorAll("[data-contact]").forEach(a => {
   else a.hidden = true;
 });
 
-// Launch date in words, e.g. "1 March 2027"
+// Launch date in words, e.g. "1 May 2027"
 (function () {
   const t = LAUNCH_DATE ? new Date(LAUNCH_DATE) : null;
   const words = t && !isNaN(t) ? t.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/London" }) : "";
