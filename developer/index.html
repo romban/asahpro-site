@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Developer beta: download Asah Stage</title>
+<meta name="description" content="Download the Asah Stage beta for Mac and Windows: presentation and live streaming for churches.">
+<meta name="theme-color" content="#0A0B0E">
+<link rel="canonical" href="https://asahpro.com/developer/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Asah Pro">
+<meta property="og:url" content="https://asahpro.com/developer/">
+<meta property="og:title" content="Download the Asah Stage beta">
+<meta property="og:description" content="Presentation and live streaming for churches. For Mac and Windows.">
+<meta property="og:image" content="https://asahpro.com/assets/img/present.jpg">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .dev-head { display: flex; align-items: center; gap: 18px; padding: 64px 0 14px; }
+  .dev-head img { width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+  .dev-head h1 { margin: 0; font-size: clamp(32px, 5vw, 44px); text-align: left; }
+  .dev-head h1 span { color: var(--ink3); font-weight: 500; }
+  .tag { display: inline-block; margin-left: 10px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; vertical-align: middle;
+         background: rgba(245,185,71,0.16); color: #F5B947; border: 1px solid rgba(245,185,71,0.4); }
+  .tag[hidden] { display: none; }
+  .dev .lede { margin: 0 0 34px; text-align: left; max-width: 660px; }
+  .ver { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+  .ver b { font-size: 20px; }
+  .ver small { color: var(--ink3); }
+  .dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .dl a { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; border-radius: 18px; text-decoration: none; color: var(--ink);
+    background: linear-gradient(180deg, rgba(255,255,255,0.09), rgba(255,255,255,0.03)); border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.1); transition: transform .08s, border-color .15s, background .15s; }
+  .dl a:hover { border-color: rgba(255,255,255,0.28); background: linear-gradient(180deg, rgba(255,255,255,0.13), rgba(255,255,255,0.05)); }
+  .dl a:active { transform: scale(0.99); }
+  .dl a .os { font-weight: 700; font-size: 17px; }
+  .dl a .sub { font-size: 13px; color: var(--ink2); }
+  .dl a .size { font-size: 12px; color: var(--ink3); }
+  .dl a[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
+  .note { margin: 16px 0 0; font-size: 14px; color: var(--ink3); }
+  .note a { color: var(--ink2); }
+  .dev h2 { font-size: 24px; margin: 48px 0 14px; }
+  .inst { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .inst h3 { margin: 0 0 10px; font-size: 17px; }
+  .inst ol { margin: 0; padding-left: 20px; color: var(--ink2); }
+  .inst ol li { margin: 6px 0; }
+  .inst ol b { color: var(--ink); }
+  .req { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px 24px; color: var(--ink2); font-size: 15px; }
+  .req b { color: var(--ink); display: block; }
+  .dev { padding-bottom: 72px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Asah Pro</a>
+      <div class="nav-links"><a href="/stage/">Asah Stage</a><a href="/edit/">Asah Edit</a><a href="/developer/" aria-current="page">Developer</a><a href="/#faq">Questions</a></div>
+      <a class="nav-cta" href="/#signup">Join the list</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap dev">
+  <div class="dev-head">
+    <img src="/assets/icon.png" alt="" width="72" height="72">
+    <h1>Asah <span>Stage</span><span class="tag" id="betaTag" hidden>BETA</span></h1>
+  </div>
+  <p class="lede">Try the latest beta before the full launch on <span data-launch>1 May 2027</span>. Some features may still change, and we'd love to hear what you think.</p>
+
+  <section class="card" aria-labelledby="dlTitle">
+    <div class="ver"><b id="dlTitle">Download</b><small id="verText">Checking for the latest version…</small></div>
+    <div class="dl" id="dl">
+      <a id="dlMacArm" aria-disabled="true"><span class="os">Mac · Apple chip</span><span class="sub">M1, M2, M3, M4 and newer</span><span class="size"></span></a>
+      <a id="dlMacIntel" aria-disabled="true"><span class="os">Mac · Intel</span><span class="sub">Older Macs with an Intel processor</span><span class="size"></span></a>
+      <a id="dlWin" aria-disabled="true"><span class="os">Windows</span><span class="sub">Windows 10 and 11, 64-bit</span><span class="size"></span></a>
+    </div>
+    <p class="note">Not sure which Mac you have? Open the Apple menu &rsaquo; <b>About This Mac</b>. If it says <b>Chip: Apple</b>, choose Apple chip. If it says <b>Processor: Intel</b>, choose Intel.</p>
+  </section>
+
+  <h2>Installing</h2>
+  <div class="inst">
+    <section class="card">
+      <h3>Mac</h3>
+      <ol>
+        <li>Open the downloaded file and drag <b>Asah Stage</b> into <b>Applications</b>.</li>
+        <li>Open Asah Stage from Applications. If your Mac says it can't verify the app, click <b>Done</b>.</li>
+        <li>Open <b>System Settings &rsaquo; Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to Asah Stage, then confirm.</li>
+        <li>The first time you use the Live room, allow <b>Camera</b>, <b>Microphone</b> and <b>Screen Recording</b> when asked.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>Windows</h3>
+      <ol>
+        <li>Run the downloaded <b>Setup</b> file.</li>
+        <li>If a blue <b>Windows protected your PC</b> box appears, click <b>More info</b>, then <b>Run anyway</b>.</li>
+        <li>Follow the installer. Asah Stage gets a shortcut on your desktop.</li>
+      </ol>
+    </section>
+  </div>
+  <p class="note">The security steps are needed only once, while Asah Stage is in beta and not yet signed with Apple and Microsoft.</p>
+
+  <h2>What you need</h2>
+  <div class="req">
+    <div><b>Mac</b>macOS 13 Ventura or newer</div>
+    <div><b>Windows</b>Windows 10 or 11, 64-bit</div>
+    <div><b>Projector</b>A second screen, projector or TV for the output</div>
+    <div><b>Streaming</b>Your own YouTube or Facebook stream key</div>
+  </div>
+
+  <h2>Feedback</h2>
+  <p class="note" style="font-size:15px">Found a bug or have an idea? Use <b>Send feedback</b> in the app, or email <a data-contact data-show-address href="#">us</a>. Your stream keys, songs and settings stay on your own computer. Older versions are on the <a href="https://github.com/romban/asah-stage-releases/releases">releases page</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Asah Pro</a>© <span data-year>2026</span> Asah Pro. All rights reserved.</div>
+    <div><b>Apps</b><a href="/stage/">Asah Stage</a><a href="/edit/">Asah Edit</a><a href="/developer/">Developer beta</a></div>
+    <div><b>Company</b><a href="/#signup">Join the list</a><a href="/#faq">Questions</a><a data-contact href="#">Contact us</a></div>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+<script>
+// Shows the newest published Asah Stage version (betas included) and links each button to its installer.
+(async () => {
+  const set = (id, asset) => {
+    const a = document.getElementById(id);
+    if (!asset) return;
+    a.href = asset.browser_download_url;
+    a.removeAttribute('aria-disabled');
+    a.querySelector('.size').textContent = (asset.size / 1048576).toFixed(0) + ' MB';
+  };
+  const verText = document.getElementById('verText');
+  try {
+    const res = await fetch('https://api.github.com/repos/romban/asah-stage-releases/releases?per_page=10', { headers: { Accept: 'application/vnd.github+json' } });
+    if (!res.ok) throw new Error(res.status);
+    const rel = (await res.json()).filter(r => !r.draft && r.assets && r.assets.length)[0];
+    if (!rel) { verText.textContent = 'The first version is on its way'; return; }
+    const find = (re) => rel.assets.find(x => re.test(x.name));
+    set('dlMacArm', find(/Mac-arm64\.dmg$/i));
+    set('dlMacIntel', find(/Mac-x64\.dmg$/i));
+    set('dlWin', find(/Windows-Setup\.exe$/i));
+    document.getElementById('betaTag').hidden = !(rel.prerelease || /^v?0\./.test(rel.tag_name) || /beta|alpha|rc/i.test(rel.tag_name + ' ' + (rel.name || '')));
+    const date = new Date(rel.published_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    verText.textContent = 'Version ' + rel.tag_name.replace(/^v/, '') + ' · ' + date;
+  } catch (e) {
+    verText.innerHTML = 'Could not load the latest version. <a href="https://github.com/romban/asah-stage-releases/releases">See all downloads</a>';
+  }
+})();
+</script>
+</body>
+</html>
