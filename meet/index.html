@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asah Meet: meeting rooms for church teams. Coming soon</title>
+<meta name="description" content="Asah Meet: meetings for video or just voice, from a link. A waiting room the host controls, voice only for weak connections, and screen sharing. Coming soon, in the browser first and then as an app.">
+<meta name="theme-color" content="#0A0B0E">
+<link rel="canonical" href="https://asahpro.com/meet/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Asah Pro">
+<meta property="og:url" content="https://asahpro.com/meet/">
+<meta property="og:title" content="Asah Meet: meet your team, wherever they are">
+<meta property="og:description" content="Video or just voice, from a link. Coming soon.">
+<meta property="og:image" content="https://asahpro.com/assets/img/desk.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .p-meet { --meet: #7BE8B9; }
+  .p-meet .eyebrow, .p-meet .pill { color: var(--meet); }
+  .p-meet .pill { background: rgba(123,232,185,0.09); border-color: rgba(123,232,185,0.3); }
+  .p-meet h1 em, .p-meet h2 em { background: linear-gradient(90deg, #BFF5DC, #3DD68C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .p-meet .ticks li::before { background-color: rgba(123,232,185,0.14); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%237BE8B9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+  .p-meet .btn-primary { background: linear-gradient(180deg, #C9F7E2, #6FDCAE); color: #06261C; box-shadow: inset 0 1px 0 rgba(255,255,255,0.5), 0 8px 26px rgba(61,214,140,0.3); }
+  .p-meet .band { background: radial-gradient(80% 120% at 50% 0%, rgba(61,214,140,0.22), transparent 70%), var(--glass); }
+  .p-meet .t-ic { background: rgba(61,214,140,0.14); border-color: rgba(61,214,140,0.35); }
+  .p-meet .t-ic svg { stroke: var(--meet); }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .steps .card { padding: 22px; }
+  .steps .n { font-size: 13px; font-weight: 700; color: var(--meet); letter-spacing: .08em; }
+  .steps h3 { margin: 6px 0 4px; font-size: 18px; }
+  .steps p { margin: 0; color: var(--ink2); font-size: 14.5px; }
+  .road { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .road .card { padding: 22px; }
+  .road .when { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--meet); }
+  .road h3 { margin: 6px 0 4px; font-size: 18px; }
+  .road p { margin: 0; color: var(--ink2); font-size: 14.5px; }
+  @media (max-width: 900px) { .steps { grid-template-columns: 1fr 1fr; } .road { grid-template-columns: 1fr; } }
+  @media (max-width: 600px) { .steps { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body class="p-meet">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Asah Pro</a>
+      <div class="nav-links"><a href="/stage/">Asah Stage</a><a href="/edit/">Asah Edit</a><a href="/meet/" aria-current="page">Asah Meet</a><a href="/cloud/">Cloud</a><a href="/developer/">Developer</a><a href="/#faq">Questions</a></div>
+      <a class="nav-cta" href="/?app=meet#signup">Join the list</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="hero">
+      <img class="app-ic" src="/assets/asah-meet.svg" alt="" width="92" height="92" style="margin:0 auto 22px; display:block">
+      <span class="pill"><i aria-hidden="true"></i>Coming soon</span>
+      <h1>Meet your team, <em>wherever they are.</em></h1>
+      <p class="lede">Asah Meet is meeting rooms for church teams and small groups. Video, or just voice. Send a link, let people in, and talk. Nothing to install.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/?app=meet#signup">Hear about Asah Meet first</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">How it works</p>
+        <h2>A link, a knock, <em>and you're in.</em></h2>
+        <p class="sub">The host decides who comes in, so a meeting stays the people you invited.</p>
+      </div>
+      <div class="steps">
+        <div class="card"><span class="n">01</span><h3>Start</h3><p>The host starts a meeting and gives it a name.</p></div>
+        <div class="card"><span class="n">02</span><h3>Invite</h3><p>Send the link by message or email. It opens in any up-to-date browser.</p></div>
+        <div class="card"><span class="n">03</span><h3>Knock</h3><p>Guests type their name, check their camera, and wait to be let in.</p></div>
+        <div class="card"><span class="n">04</span><h3>Talk</h3><p>The host lets each person in, or opens the door so everyone comes straight in.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap feature">
+      <div>
+        <p class="eyebrow">Voice only</p>
+        <h2>Works on a weak connection.</h2>
+        <p>Not everyone has fast internet. Anyone can choose Voice only: no video is sent or received, so the call keeps going on a phone with one bar of signal.</p>
+        <ul class="ticks">
+          <li>Voice only for anyone, at any time</li>
+          <li>Each person gets the picture size their screen shows, nothing bigger</li>
+          <li>Reconnects on its own after a drop</li>
+        </ul>
+      </div>
+      <div class="call" role="img" aria-label="Illustration of an Asah Meet call: four people, one on voice only, and a guest waiting to be let in">
+          <div class="call-grid">
+            <div class="ct" style="--c:#2E7D6B"><b>PA</b><span>Pastor · host</span></div>
+            <div class="ct" style="--c:#3B5BA8"><b>GR</b><span>Grace</span></div>
+            <div class="ct voice" style="--c:#6B4FA0"><b>TO</b><span>Tom · voice only</span></div>
+            <div class="ct" style="--c:#8A5A2B"><b>AM</b><span>Ama</span></div>
+          </div>
+          <div class="call-knock"><span><b>Sam</b> is waiting to come in</span><i>Turn away</i><em>Let in</em></div>
+        </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">For the host</p>
+        <h2>You stay in charge.</h2>
+      </div>
+      <div class="tiles">
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v15"/><path d="M2 20h20M12 12h.01"/></svg></div><h3>A waiting room</h3><p>See who is knocking. Let them in or turn them away, or let everyone in without asking.</p></div>
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M3 3l18 18"/></svg></div><h3>Mute and remove</h3><p>Mute anyone, remove anyone, and end the meeting for everyone with one button.</p></div>
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M12 8v5M9.5 10.5 12 8l2.5 2.5"/></svg></div><h3>Share your screen</h3><p>Show slides, a document or a video to everyone in the meeting.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">What's coming</p>
+        <h2>From the browser to an app.</h2>
+        <p class="sub">Asah Meet starts in the browser and grows into an app of its own.</p>
+      </div>
+      <div class="road">
+        <div class="card"><span class="when">First</span><h3>In the browser</h3><p>Meetings that open from a link on a phone, tablet or computer.</p></div>
+        <div class="card"><span class="when">Next</span><h3>The Asah Meet app</h3><p>An app for phones and computers, with the meetings you host close to hand.</p></div>
+        <div class="card"><span class="when">Planned</span><h3>Call in to the service</h3><p>Bring a guest from Asah Meet into your live stream in Asah Stage.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>Be the first to try it.</h2>
+        <p>Join the list, tick Asah Meet, and we'll tell you as soon as there's something to try.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="/?app=meet#signup">Join the list</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Asah Pro</a>© <span data-year>2026</span> Asah Pro. All rights reserved.</div>
+    <div><b>Apps</b><a href="/stage/">Asah Stage</a><a href="/edit/">Asah Edit</a><a href="/meet/">Asah Meet</a><a href="/developer/">Developer beta</a></div>
+    <div><b>Support</b><a href="/cloud/">Asah Cloud</a><a href="/#faq">Questions</a><a data-contact href="#">Contact us</a></div>
+    <div><b>Company</b><a href="/#signup">Join the list</a></div>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>
