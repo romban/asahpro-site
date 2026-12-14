@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asah Social: posts for every service, in seconds</title>
+<meta name="description" content="Asah Social makes your church's posts: verses, sermon quotes, events and sermon notes carousels made from Sunday's sermon. Save pictures or videos in every size, with the caption ready.">
+<meta name="theme-color" content="#0A0B0E">
+<link rel="canonical" href="https://asahpro.com/social/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Asah Pro">
+<meta property="og:url" content="https://asahpro.com/social/">
+<meta property="og:title" content="Asah Social: posts for every service, in seconds">
+<meta property="og:description" content="Verses, sermon quotes, events and sermon notes carousels, made from your service. Pictures or videos in every size.">
+<meta property="og:image" content="https://asahpro.com/assets/img/social-editor.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "WebApplication", "name": "Asah Social", "applicationCategory": "DesignApplication",
+  "operatingSystem": "Any (web browser)", "url": "https://asahpro.com/social/", "publisher": { "@type": "Organization", "name": "Asah Pro", "url": "https://asahpro.com/" } }
+</script>
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  /* Asah Social's own colour: pink, like the app */
+  body.p-social {
+    background:
+      radial-gradient(900px 560px at 12% -10%, rgba(255, 92, 158, 0.22), transparent 60%),
+      radial-gradient(800px 520px at 95% 5%, rgba(158, 112, 240, 0.16), transparent 60%),
+      linear-gradient(180deg, #14111A, #0A0B0E 65%);
+    background-attachment: fixed;
+  }
+  .p-social h1 em, .p-social h2 em { background-image: linear-gradient(90deg, #FFB3D2, #FF5C9E); }
+  .p-social .eyebrow { color: #FF8CBC; }
+  .p-social .pill { color: #FF8CBC; background: rgba(255,92,158,0.09); border-color: rgba(255,92,158,0.3); }
+  .p-social .ticks li::before { background-color: rgba(255,92,158,0.14); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23FF8CBC' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+  .p-social .shot { box-shadow: 0 50px 120px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.08) inset, 0 0 140px rgba(255,92,158,0.18); }
+  .p-social .btn-primary { background: linear-gradient(180deg, #FF9CC6, #FF5C9E); color: #2A0716; box-shadow: inset 0 1px 0 rgba(255,255,255,0.5), 0 8px 26px rgba(255,92,158,0.35); }
+  .p-social .band { background: radial-gradient(80% 120% at 50% 0%, rgba(255,92,158,0.22), transparent 70%), var(--glass); }
+  .p-social .t-ic { background: rgba(255,92,158,0.14); border-color: rgba(255,92,158,0.35); }
+  .p-social .t-ic svg { stroke: #FF8CBC; }
+  .p-social .tile.new { border-color: rgba(255,92,158,0.35); }
+  .tag-new { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: .06em; vertical-align: middle; color: #2A0716; background: #FF8CBC; }
+  /* the carousel: four slides, overlapping a little like a swipe */
+  .slides { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 8px; }
+  .slides figure { margin: 0; }
+  .slides img { display: block; width: 100%; aspect-ratio: 1; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+  .slides figcaption { margin-top: 10px; color: var(--ink3); font-size: 14px; text-align: center; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: step; }
+  .steps .card h3 { margin: 0 0 6px; font-size: 19px; }
+  .steps .card p { margin: 0; color: var(--ink2); font-size: 15px; }
+  .steps .card::before { counter-increment: step; content: "0" counter(step); display: block; font-weight: 800; font-size: 14px; letter-spacing: .08em; color: #FF8CBC; margin-bottom: 10px; }
+  @media (max-width: 900px) { .slides { grid-template-columns: 1fr 1fr; } .steps { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body class="p-social">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Asah Pro</a>
+      <div class="nav-links"><a href="/stage/">Asah Stage</a><a href="/social/" aria-current="page">Asah Social</a><a href="/edit/">Asah Edit</a><a href="/meet/">Asah Meet</a><a href="/cloud/">Cloud</a><a href="/developer/">Developer</a><a href="/#faq">Questions</a></div>
+      <a class="nav-cta" href="https://cloud.asahpro.com/social/">Open Asah Social</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="hero">
+      <img class="app-ic" src="/assets/asah-social.png" alt="" width="92" height="92">
+      <p class="eyebrow">Asah Social</p>
+      <h1>Posts for every service, <em>in seconds.</em></h1>
+      <p class="lede">Verses, sermon quotes, events and sermon notes, laid out for you with the caption written. Save a picture or a video in every size and post it. No design skills needed.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://cloud.asahpro.com/social/">Make your first post</a>
+        <a class="btn btn-ghost" href="#notes">See sermon notes</a>
+      </div>
+      <p class="launch-note">Works in your browser. Built into Asah Stage too.</p>
+      <div class="shot"><img src="/assets/img/social-editor.jpg" alt="The Asah Social editor: post types on the left, a John 3:16 verse post in the middle, and its caption ready to copy on the right" width="2000" height="1250"></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap feature">
+      <div>
+        <p class="eyebrow">The editor</p>
+        <h2>Built for how churches post.</h2>
+        <p>Pick what it is, type the words, and Asah Social does the layout. Click anything on the post to change it, drag to move it, pull the corners to resize.</p>
+        <ul class="ticks">
+          <li>Verses, sermon quotes, events, "Join us live", or your own words</li>
+          <li>Layouts for each one: Classic, Bold, Elegant, Photo and more</li>
+          <li>Square, portrait, tall and wide, from one design</li>
+          <li>Free photos and videos to put behind your words, or your own</li>
+          <li>Save as a picture or a short video</li>
+          <li>The caption is written for you, ready to copy</li>
+        </ul>
+      </div>
+      <div class="media"><img src="/assets/img/social-layouts.jpg" alt="Choosing a layout for a verse post in Asah Social: Classic, Bold, Elegant and Photo" loading="lazy" width="1300" height="1000"></div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">New · Sermon notes</p>
+        <h2>Sunday's sermon, <em>as a carousel.</em></h2>
+        <p class="sub">Asah Stage listens to the service. When the preacher numbers their points, it makes a carousel by itself: a cover with the sermon's title, a slide for each point with its takeaway, the verse read for it, the best lines, and where to watch the full message.</p>
+      </div>
+      <div class="slides">
+        <figure><img src="/assets/img/social-notes-1.jpg" alt="Cover slide: Sermon notes, Hope That Holds, a message by Pastor Ada" loading="lazy" width="720" height="720"><figcaption>The cover</figcaption></figure>
+        <figure><img src="/assets/img/social-notes-2.jpg" alt="Point 1 slide: Hope keeps you steady, Hebrews 6:19" loading="lazy" width="720" height="720"><figcaption>Each point</figcaption></figure>
+        <figure><img src="/assets/img/social-notes-3.jpg" alt="Verse slide: Thy word is a lamp unto my feet, Psalms 119:105" loading="lazy" width="720" height="720"><figcaption>The verse for it</figcaption></figure>
+        <figure><img src="/assets/img/social-notes-4.jpg" alt="Last slide: Watch the full message, with the church's YouTube link" loading="lazy" width="720" height="720"><figcaption>Watch the full message</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap feature flip">
+      <div>
+        <p class="eyebrow">In Asah Stage</p>
+        <h2>Made from the service you just ran.</h2>
+        <p>Open the Social room after the service and the posts are already there: every verse that was read, the sermon's strongest lines, the sermon notes carousel, and posts inviting people to join you next week.</p>
+        <ul class="ticks">
+          <li>Edit any slide's words; the caption follows</li>
+          <li>Slides numbered 1/8, 2/8… so they read in order when swiped</li>
+          <li>Add the preacher's photo: the background is taken out for you, on your computer</li>
+          <li>Your logo and church name on every post</li>
+          <li>Save the carousel in one click, or send a post to Asah Social for photos and video</li>
+        </ul>
+      </div>
+      <div class="media"><img src="/assets/img/social-room.jpg" alt="The Social room in Asah Stage, with a sermon notes carousel of eight slides ready to save" loading="lazy" width="1440" height="900"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps. No design skills.</h2>
+        <p class="sub">From an idea, or from Sunday's service, to a finished post.</p>
+      </div>
+      <div class="steps">
+        <div class="card"><h3>Pick what it is</h3><p>Verse, sermon, event or live service, or let Asah Stage make them from the service.</p></div>
+        <div class="card"><h3>Change the words</h3><p>Click any word or picture on the post to change it. Every size updates with it.</p></div>
+        <div class="card"><h3>Save and post</h3><p>Save a picture or a video in square, portrait or story size, with the caption ready to copy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">And more</p>
+        <h2>Thought through for the media team.</h2>
+      </div>
+      <div class="tiles">
+        <div class="card tile new"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="M19 7v10M22 9v6"/></svg></div><h3>Sermon notes carousels<span class="tag-new">NEW</span></h3><p>The points the preacher numbered, with the verse for each, ready to swipe.</p></div>
+        <div class="card tile new"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><h3>Preacher photo cut-out<span class="tag-new">NEW</span></h3><p>Choose a photo and the background is taken out, right on your computer.</p></div>
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></div><h3>Captions written</h3><p>Each post comes with a caption and hashtags, ready to paste.</p></div>
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="12" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg></div><h3>Every size</h3><p>Square for the feed, tall for Stories, Status and Reels, wide for YouTube.</p></div>
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div><h3>Pictures or video</h3><p>Words that move in gently, saved as a short video for Reels and Status.</p></div>
+        <div class="card tile"><div class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.6-4.6 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6-4.6-4.1 6.1-.6z"/></svg></div><h3>Your church's look</h3><p>Your logo, name and highlight colour on every post, set once.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>Ready for this week's posts?</h2>
+        <p>Asah Social works in your browser. For sermon notes made from your service, use the Social room in Asah Stage.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://cloud.asahpro.com/social/">Open Asah Social</a>
+          <a class="btn btn-ghost" href="/stage/">See Asah Stage</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Asah Pro</a>© <span data-year>2026</span> Asah Pro. All rights reserved.</div>
+    <div><b>Apps</b><a href="/stage/">Asah Stage</a><a href="/social/">Asah Social</a><a href="/edit/">Asah Edit</a><a href="/meet/">Asah Meet</a><a href="/developer/">Developer beta</a></div>
+    <div><b>Support</b><a href="/cloud/">Asah Cloud</a><a href="/#faq">Questions</a><a data-contact href="#">Contact us</a></div>
+    <div><b>Company</b><a href="/#signup">Join the list</a></div>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>
