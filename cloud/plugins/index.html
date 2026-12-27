@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asah plugins: 31 sound tools for Asah Stage and Asah Edit</title>
+<meta name="description" content="Asah's own sound plugins: noise removal, voice levelling, EQ, compressors, reverbs and more. Each one is its own download from Asah Cloud.">
+<meta name="theme-color" content="#0A0B0E">
+<link rel="canonical" href="https://asahpro.com/cloud/plugins/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Asah Pro">
+<meta property="og:url" content="https://asahpro.com/cloud/plugins/">
+<meta property="og:title" content="Asah plugins: 31 sound tools for Asah Stage and Asah Edit">
+<meta property="og:description" content="Asah's own sound plugins: noise removal, voice levelling, EQ, compressors, reverbs and more. Each one is its own download from Asah Cloud.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.pl-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 22px; }
+.pl-bar input { flex: 1 1 240px; height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--glass); color: var(--ink); font: inherit; font-size: 15px; }
+.pl-bar input:focus { outline: 2px solid rgba(255,255,255,0.4); outline-offset: 1px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips button { height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--ink2); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.chips button[aria-pressed="true"] { background: #fff; color: #0A0B0E; border-color: #fff; }
+.pl-count { color: var(--ink2); font-size: 14px; margin: 0 0 14px; }
+.pl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.pl { display: flex; flex-direction: column; padding: 0; overflow: hidden; text-align: left; border-radius: 18px; border: 1px solid var(--line); background: var(--glass); color: var(--ink); font: inherit; cursor: pointer; transition: transform .18s ease, border-color .18s ease; }
+.pl:hover, .pl:focus-visible { transform: translateY(-3px); border-color: rgba(255,255,255,0.28); outline: none; }
+.pl img { display: block; width: 100%; height: auto; aspect-ratio: 680 / 384; object-fit: cover; background: #151417; }
+.pl-t { display: block; padding: 14px 16px 18px; }
+.pl-t b { display: block; font-size: 12px; letter-spacing: 0.06em; color: var(--ink2); }
+.pl-t strong { display: block; margin: 2px 0 6px; font-size: 18px; }
+.pl-t em { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font-style: normal; font-size: 14px; line-height: 1.45; color: var(--ink2); }
+.pl[hidden] { display: none; }
+.pl-sec { margin: 0 0 56px; } .pl-sec h2 { margin: 0 0 6px; font-size: clamp(26px, 3.4vw, 36px); } .pl-sec .sub { margin-bottom: 20px; } .pl-sec[hidden] { display: none; }
+.pl-none { color: var(--ink2); padding: 30px 0; }
+dialog.pl-d { width: min(820px, 94vw); padding: 0; border: 1px solid var(--line); border-radius: 22px; background: #121317; color: var(--ink); }
+dialog.pl-d::backdrop { background: rgba(0,0,0,0.6); backdrop-filter: blur(6px); }
+.pl-d img { display: block; width: 100%; height: auto; aspect-ratio: 680 / 384; background: #151417; }
+.pl-d .in { padding: 22px 26px 26px; }
+.pl-d b.code { font-size: 13px; letter-spacing: 0.06em; color: var(--ink2); }
+.pl-d h2 { margin: 2px 0 10px; font-size: 28px; }
+.pl-d p { color: var(--ink2); font-size: 16px; line-height: 1.55; margin: 0 0 16px; }
+.pl-d .meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+.pl-d .meta span { padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); font-size: 13px; color: var(--ink2); }
+.pl-d .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.pl-d .x { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(0,0,0,0.55); color: #fff; font-size: 20px; cursor: pointer; }
+.pl-d .nav { margin-left: auto; display: flex; gap: 6px; }
+.pl-d .nav button { height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line); background: none; color: var(--ink); font: inherit; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .pl { transition: none; } .pl:hover { transform: none; } }
+</style>
+</head>
+<body class="p-cloud">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Asah Pro</a>
+      <div class="nav-links"><a href="/stage/">Asah Stage</a><a href="/social/">Asah Social</a><a href="/edit/">Asah Edit</a><a href="/meet/">Asah Meet</a><a href="/cloud/" aria-current="page">Cloud</a><a href="/developer/">Developer</a><a href="/#faq">Questions</a></div>
+      <a class="nav-cta" href="/?app=stage#signup">Join the list</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="hero">
+      <p class="eyebrow">Asah Cloud &middot; Plugins</p>
+      <h1>31 sound tools. <em>Take the ones you need.</em></h1>
+      <p class="lede">Asah&rsquo;s own plugins for cleaning, shaping and finishing sound, in Asah Stage and Asah Edit. Each one comes on its own from Asah Cloud, and keeps working offline once it&rsquo;s on your computer.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="pl-bar">
+        <input id="plFind" type="search" placeholder="Search: noise, echo, voice, warmth..." aria-label="Search the plugins" autocomplete="off">
+        <div class="chips" role="group" aria-label="Show"><button type="button" data-g="All" aria-pressed="true">All</button><button type="button" data-g="Clean up" aria-pressed="false">Clean up</button><button type="button" data-g="Voice" aria-pressed="false">Voice</button><button type="button" data-g="Tone" aria-pressed="false">Tone</button><button type="button" data-g="Dynamics" aria-pressed="false">Dynamics</button><button type="button" data-g="Space" aria-pressed="false">Space</button><button type="button" data-g="Mix" aria-pressed="false">Mix</button></div>
+      </div>
+      <p class="pl-count" id="plCount" aria-live="polite">All 31 plugins</p>
+      <div class="pl-sec" data-sec="Clean up">
+        <h2>Clean up</h2>
+        <p class="sub">Take out noise, echo, hum, clicks and harsh sounds, and keep the voice natural.</p>
+        <div class="pl-grid">
+          <button class="pl" type="button" data-id="asah.denoise" data-group="Clean up" data-apps="Stage Edit" data-find="nr-27 noise remover clean up takes out noise. steady: hiss, hum, air conditioning. messy: follows traffic, crowds and wind as they change. voice model: knows what a voice sounds like and takes out everything else, even noise that never holds still (light uses less of the computer). keep voice natural gives the voice back if the model ever takes some of it."><img src="/assets/img/plugins/asah.denoise.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>NR-27</b><strong>Noise Remover</strong><em>Takes out noise. Steady: hiss, hum, air conditioning. Messy: follows traffic, crowds and wind as they change. Voice model: knows what a voice sounds like and takes out everything else, even noise that never holds still (Light uses less of the computer). Keep voice natural gives the voice back if the model ever takes some of it.</em></span></button>
+          <button class="pl" type="button" data-id="asah.clearroom" data-group="Clean up" data-apps="Stage Edit" data-find="cr-27 clear room clean up takes the room&#x27;s echo off a voice. it hears how long the room rings (or pick the room), and takes out only the late echo: the voice and its first reflections stay, so it still sounds like a person in a place. amount is the most it ever takes down."><img src="/assets/img/plugins/asah.clearroom.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>CR-27</b><strong>Clear Room</strong><em>Takes the room&#x27;s echo off a voice. It hears how long the room rings (or pick the room), and takes out only the late echo: the voice and its first reflections stay, so it still sounds like a person in a place. Amount is the most it ever takes down.</em></span></button>
+          <button class="pl" type="button" data-id="asah.repair" data-group="Clean up" data-apps="Stage Edit" data-find="sr-27 sound repair clean up fixes faults: clicks, mouth clicks, hum, clipped peaks, pops on p and b, breaths, echo, and noise around a voice. paint over a cough or a phone in the picture of the sound to take it out."><img src="/assets/img/plugins/asah.repair.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>SR-27</b><strong>Sound Repair</strong><em>Fixes faults: clicks, mouth clicks, hum, clipped peaks, pops on p and b, breaths, echo, and noise around a voice. Paint over a cough or a phone in the picture of the sound to take it out.</em></span></button>
+          <button class="pl" type="button" data-id="asah.clean" data-group="Clean up" data-apps="Stage Edit" data-find="cu-27 one-knob clean-up clean up one knob: rumble, room, &quot;s&quot; and level, all at once."><img src="/assets/img/plugins/asah.clean.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>CU-27</b><strong>One-Knob Clean-up</strong><em>One knob: rumble, room, &quot;s&quot; and level, all at once.</em></span></button>
+          <button class="pl" type="button" data-id="asah.dereverb" data-group="Clean up" data-apps="Stage Edit" data-find="qd-27 quick de-echo clean up a quick, light way to take a room&#x27;s echo off a voice. for more control, use cr-27 clear room."><img src="/assets/img/plugins/asah.dereverb.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>QD-27</b><strong>Quick De-echo</strong><em>A quick, light way to take a room&#x27;s echo off a voice. For more control, use CR-27 Clear Room.</em></span></button>
+          <button class="pl" type="button" data-id="asah.gate" data-group="Clean up" data-apps="Stage Edit" data-find="gt-27 gate clean up quietens the room between words."><img src="/assets/img/plugins/asah.gate.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>GT-27</b><strong>Gate</strong><em>Quietens the room between words.</em></span></button>
+          <button class="pl" type="button" data-id="asah.deesser" data-group="Clean up" data-apps="Stage Edit" data-find="ds-27 de-esser clean up softens sharp &quot;s&quot; sounds."><img src="/assets/img/plugins/asah.deesser.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>DS-27</b><strong>De-esser</strong><em>Softens sharp &quot;s&quot; sounds.</em></span></button>
+          <button class="pl" type="button" data-id="asah.roomtone" data-group="Clean up" data-apps="Edit" data-find="rt-27 room tone clean up learns the room&#x27;s quiet as it plays and fills gaps and hard cuts with it, so edits never drop to dead silence."><img src="/assets/img/plugins/asah.roomtone.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>RT-27</b><strong>Room Tone</strong><em>Learns the room&#x27;s quiet as it plays and fills gaps and hard cuts with it, so edits never drop to dead silence.</em></span></button>
+        </div>
+      </div>
+      <div class="pl-sec" data-sec="Voice">
+        <h2>Voice</h2>
+        <p class="sub">Set a voice up, keep it level, keep it above the music, fix the pitch, or give it a character.</p>
+        <div class="pl-grid">
+          <button class="pl" type="button" data-id="asah.voice" data-group="Voice" data-apps="Stage Edit" data-find="vc-27 vocal chain voice a whole vocal chain in one: clean-up eq, de-ess, compression, warmth, doubler and reverb. let it listen and it sets everything for a style."><img src="/assets/img/plugins/asah.voice.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>VC-27</b><strong>Vocal Chain</strong><em>A whole vocal chain in one: clean-up EQ, de-ess, compression, warmth, doubler and reverb. Let it listen and it sets everything for a style.</em></span></button>
+          <button class="pl" type="button" data-id="asah.even" data-group="Voice" data-apps="Stage Edit" data-find="vl-27 voice leveller voice evens out a voice in one go: levels it to the target while someone speaks, holds between words without lifting the room, and catches loud syllables. the voice model hears what&#x27;s really speech, so a door, a cough or a bang is never levelled as a voice."><img src="/assets/img/plugins/asah.even.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>VL-27</b><strong>Voice Leveller</strong><em>Evens out a voice in one go: levels it to the target while someone speaks, holds between words without lifting the room, and catches loud syllables. The voice model hears what&#x27;s really speech, so a door, a cough or a bang is never levelled as a voice.</em></span></button>
+          <button class="pl" type="button" data-id="asah.rider" data-group="Voice" data-apps="Stage Edit" data-find="vr-27 voice lift voice rides the voice up and down to a steady level. gaps and breaths are left alone. it can keep the voice above the music, and write its moves as keyframes."><img src="/assets/img/plugins/asah.rider.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>VR-27</b><strong>Voice Lift</strong><em>Rides the voice up and down to a steady level. Gaps and breaths are left alone. It can keep the voice above the music, and write its moves as keyframes.</em></span></button>
+          <button class="pl" type="button" data-id="asah.tune" data-group="Voice" data-apps="Stage Edit" data-find="pf-27 pitch fix voice pitch correction. it hears each note and moves it to the nearest note of the key at the speed you set; read the notes to see them and drag any one where you want it."><img src="/assets/img/plugins/asah.tune.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>PF-27</b><strong>Pitch Fix</strong><em>Pitch correction. It hears each note and moves it to the nearest note of the key at the speed you set; read the notes to see them and drag any one where you want it.</em></span></button>
+          <button class="pl" type="button" data-id="asah.match" data-group="Voice" data-apps="Edit" data-find="mm-27 mic match voice makes this track sound like another mic or room. pick the track to sound like and asah learns the difference; amount sets how far."><img src="/assets/img/plugins/asah.match.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>MM-27</b><strong>Mic Match</strong><em>Makes this track sound like another mic or room. Pick the track to sound like and Asah learns the difference; Amount sets how far.</em></span></button>
+          <button class="pl" type="button" data-id="asah.voicefx" data-group="Voice" data-apps="Stage Edit" data-find="cv-27 character voices voice character voices for story and anime edits: phone, radio, walkie-talkie, megaphone, robot, monster and small."><img src="/assets/img/plugins/asah.voicefx.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>CV-27</b><strong>Character Voices</strong><em>Character voices for story and anime edits: phone, radio, walkie-talkie, megaphone, robot, monster and small.</em></span></button>
+        </div>
+      </div>
+      <div class="pl-sec" data-sec="Tone">
+        <h2>Tone</h2>
+        <p class="sub">Shape how it sounds: brighter, warmer, fuller, or with the soft edge of tape.</p>
+        <div class="pl-grid">
+          <button class="pl" type="button" data-id="asah.eq" data-group="Tone" data-apps="Stage Edit" data-find="eq-27 eq tone shape the sound: cut rumble, warm it up, add air."><img src="/assets/img/plugins/asah.eq.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>EQ-27</b><strong>EQ</strong><em>Shape the sound: cut rumble, warm it up, add air.</em></span></button>
+          <button class="pl" type="button" data-id="asah.dyneq" data-group="Tone" data-apps="Stage Edit" data-find="dq-27 dynamic eq tone tames boomy, harsh or hissy bits only while they happen. each band turns down only when it gets louder than its threshold."><img src="/assets/img/plugins/asah.dyneq.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>DQ-27</b><strong>Dynamic EQ</strong><em>Tames boomy, harsh or hissy bits only while they happen. Each band turns down only when it gets louder than its threshold.</em></span></button>
+          <button class="pl" type="button" data-id="asah.passive" data-group="Tone" data-apps="Stage Edit" data-find="vq-27 vintage eq tone broad, musical lows and highs: warmth and air without harshness. boost and cut on the lows together gives a tight bottom."><img src="/assets/img/plugins/asah.passive.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>VQ-27</b><strong>Vintage EQ</strong><em>Broad, musical lows and highs: warmth and air without harshness. Boost and cut on the lows together gives a tight bottom.</em></span></button>
+          <button class="pl" type="button" data-id="asah.tubepre" data-group="Tone" data-apps="Stage Edit" data-find="tp-27 tube preamp tone a valve preamp: warmth that grows as you push the gain. level brings it back; low and high shelves shape it."><img src="/assets/img/plugins/asah.tubepre.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>TP-27</b><strong>Tube Preamp</strong><em>A valve preamp: warmth that grows as you push the gain. Level brings it back; low and high shelves shape it.</em></span></button>
+          <button class="pl" type="button" data-id="asah.tape" data-group="Tone" data-apps="Stage Edit" data-find="tw-27 tape warmth tone tape warmth: soft saturation, the low bump and soft top of tape at that speed, wow and flutter, and a little hiss if you like."><img src="/assets/img/plugins/asah.tape.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>TW-27</b><strong>Tape Warmth</strong><em>Tape warmth: soft saturation, the low bump and soft top of tape at that speed, wow and flutter, and a little hiss if you like.</em></span></button>
+          <button class="pl" type="button" data-id="asah.saturation" data-group="Tone" data-apps="Stage Edit" data-find="wm-27 warmth tone warmth and grit."><img src="/assets/img/plugins/asah.saturation.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>WM-27</b><strong>Warmth</strong><em>Warmth and grit.</em></span></button>
+        </div>
+      </div>
+      <div class="pl-sec" data-sec="Dynamics">
+        <h2>Dynamics</h2>
+        <p class="sub">Even out the level, from gentle and smooth to fast and gritty, with a safe ceiling on top.</p>
+        <div class="pl-grid">
+          <button class="pl" type="button" data-id="asah.compressor" data-group="Dynamics" data-apps="Stage Edit" data-find="cp-27 compressor dynamics evens the level: loud bits come down."><img src="/assets/img/plugins/asah.compressor.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>CP-27</b><strong>Compressor</strong><em>Evens the level: loud bits come down.</em></span></button>
+          <button class="pl" type="button" data-id="asah.fet" data-group="Dynamics" data-apps="Stage Edit" data-find="fc-27 fast compressor dynamics a fast compressor with grit. turn the input up to compress more; the output brings the level back. &quot;all&quot; bites hardest."><img src="/assets/img/plugins/asah.fet.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>FC-27</b><strong>Fast Compressor</strong><em>A fast compressor with grit. Turn the input up to compress more; the output brings the level back. &quot;All&quot; bites hardest.</em></span></button>
+          <button class="pl" type="button" data-id="asah.opto" data-group="Dynamics" data-apps="Stage Edit" data-find="sl-27 smooth leveller dynamics a smooth leveller: peak reduction for how much, gain to bring it back, limit for a firmer hold. ignore the lows stops bass and pops making it pump; emphasis lets bright sounds drive it harder (a gentle de-ess); mix keeps some of the untouched sound under it. lovely after the fc-27 fast compressor on a voice."><img src="/assets/img/plugins/asah.opto.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>SL-27</b><strong>Smooth Leveller</strong><em>A smooth leveller: Peak reduction for how much, Gain to bring it back, Limit for a firmer hold. Ignore the lows stops bass and pops making it pump; Emphasis lets bright sounds drive it harder (a gentle de-ess); Mix keeps some of the untouched sound under it. Lovely after the FC-27 Fast Compressor on a voice.</em></span></button>
+          <button class="pl" type="button" data-id="asah.bus" data-group="Dynamics" data-apps="Stage Edit" data-find="mg-27 mix glue dynamics mix glue: a smooth compressor for a bus or the whole mix. auto release lets go quickly after a hit and slowly after a long push."><img src="/assets/img/plugins/asah.bus.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>MG-27</b><strong>Mix Glue</strong><em>Mix glue: a smooth compressor for a bus or the whole mix. Auto release lets go quickly after a hit and slowly after a long push.</em></span></button>
+          <button class="pl" type="button" data-id="asah.punch" data-group="Dynamics" data-apps="Stage Edit" data-find="hs-27 hit shaper dynamics shapes hits: attack makes the start of each hit stronger or softer, sustain makes what rings after longer or shorter."><img src="/assets/img/plugins/asah.punch.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>HS-27</b><strong>Hit Shaper</strong><em>Shapes hits: Attack makes the start of each hit stronger or softer, Sustain makes what rings after longer or shorter.</em></span></button>
+          <button class="pl" type="button" data-id="asah.limiter" data-group="Dynamics" data-apps="Stage Edit" data-find="lm-27 limiter dynamics a ceiling the sound never goes past."><img src="/assets/img/plugins/asah.limiter.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>LM-27</b><strong>Limiter</strong><em>A ceiling the sound never goes past.</em></span></button>
+        </div>
+      </div>
+      <div class="pl-sec" data-sec="Space">
+        <h2>Space</h2>
+        <p class="sub">Put the sound in a room, a hall or a lush plate, or add echoes that fade.</p>
+        <div class="pl-grid">
+          <button class="pl" type="button" data-id="asah.reverb" data-group="Space" data-apps="Stage Edit" data-find="rv-27 reverb space a room or hall behind the sound."><img src="/assets/img/plugins/asah.reverb.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>RV-27</b><strong>Reverb</strong><em>A room or hall behind the sound.</em></span></button>
+          <button class="pl" type="button" data-id="asah.plate" data-group="Space" data-apps="Stage Edit" data-find="pr-27 plate reverb space a lush plate reverb: bright, dense and smooth. size, decay, pre-delay, damping, width, low and high cut."><img src="/assets/img/plugins/asah.plate.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>PR-27</b><strong>Plate Reverb</strong><em>A lush plate reverb: bright, dense and smooth. Size, decay, pre-delay, damping, width, low and high cut.</em></span></button>
+          <button class="pl" type="button" data-id="asah.delay" data-group="Space" data-apps="Stage Edit" data-find="ec-27 echo space echoes that repeat and fade."><img src="/assets/img/plugins/asah.delay.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>EC-27</b><strong>Echo</strong><em>Echoes that repeat and fade.</em></span></button>
+        </div>
+      </div>
+      <div class="pl-sec" data-sec="Mix">
+        <h2>Mix</h2>
+        <p class="sub">Make the music make room for the voice, and finish the whole mix in one click.</p>
+        <div class="pl-grid">
+          <button class="pl" type="button" data-id="asah.ducker" data-group="Mix" data-apps="Stage Edit" data-find="md-27 music dip mix dips this sound while a voice is talking."><img src="/assets/img/plugins/asah.ducker.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>MD-27</b><strong>Music Dip</strong><em>Dips this sound while a voice is talking.</em></span></button>
+          <button class="pl" type="button" data-id="asah.master" data-group="Mix" data-apps="Stage Edit" data-find="fn-27 finisher mix a one-click finish: tone, three-band compression, width with the lows in the middle, and a limiter that checks between samples. &quot;finish the mix&quot; sets push for -14 lufs."><img src="/assets/img/plugins/asah.master.webp" alt="" loading="lazy" width="544" height="307"><span class="pl-t"><b>FN-27</b><strong>Finisher</strong><em>A one-click finish: tone, three-band compression, width with the lows in the middle, and a limiter that checks between samples. &quot;Finish the mix&quot; sets Push for -14 LUFS.</em></span></button>
+        </div>
+      </div>
+      <p class="pl-none" id="plNone" hidden>No plugin matches that. Try a simpler word, like &ldquo;noise&rdquo; or &ldquo;voice&rdquo;.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Good to know</p>
+      <h2>How the plugins work.</h2>
+      <div class="tiles">
+        <div class="card tile"><h3>One at a time</h3><p>Every plugin is its own download. Get the ones you use, and nothing you don&rsquo;t.</p></div>
+        <div class="card tile"><h3>Yours on your computer</h3><p>Once it&rsquo;s downloaded, a plugin works with no internet, so Sunday never depends on the Wi-Fi.</p></div>
+        <div class="card tile"><h3>Never cut off mid-service</h3><p>A plugin that&rsquo;s running keeps running. Anything about your account waits until the app is closed.</p></div>
+        <div class="card tile"><h3>Updates on their own</h3><p>A plugin gets its fixes straight from Asah Cloud, without waiting for a new version of the app.</p></div>
+        <div class="card tile"><h3>Each with its own look</h3><p>Every plugin moves with the sound, so you can see what it&rsquo;s doing at a glance.</p></div>
+        <div class="card tile"><h3>Pricing at launch</h3><p>Which plugins are free and which are paid will be announced closer to launch.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>Be first to hear when they&rsquo;re ready.</h2>
+        <p>Join the list and we&rsquo;ll tell you when the plugin library opens.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="/#signup">Join the list</a><a class="btn btn-ghost" href="/cloud/">About Asah Cloud</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="pl-d" id="plD" aria-label="Plugin">
+  <button class="x" type="button" aria-label="Close">&times;</button>
+  <img src="" alt="" width="680" height="384">
+  <div class="in">
+    <b class="code"></b><h2></h2><p></p><div class="meta"></div>
+    <div class="row"><a class="btn btn-primary" href="/#signup">Tell me when it&rsquo;s ready</a><div class="nav"><button type="button" data-k="-1">Previous</button><button type="button" data-k="1">Next</button></div></div>
+  </div>
+</dialog>
+
+<footer>
+  <div class="wrap foot">
+    <div><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Asah Pro</a>© <span data-year>2026</span> Asah Pro. All rights reserved.</div>
+    <div><b>Apps</b><a href="/stage/">Asah Stage</a><a href="/social/">Asah Social</a><a href="/edit/">Asah Edit</a><a href="/meet/">Asah Meet</a><a href="/developer/">Developer beta</a></div>
+    <div><b>Support</b><a href="/cloud/">Asah Cloud</a><a href="/#faq">Questions</a><a data-contact href="#">Contact us</a></div>
+    <div><b>Company</b><a href="/#signup">Join the list</a></div>
+  </div>
+</footer>
+<script>
+(() => {
+  const DATA = {"asah.denoise": {"id": "asah.denoise", "code": "NR-27", "name": "Noise Remover", "group": "Clean up", "what": "Takes out noise. Steady: hiss, hum, air conditioning. Messy: follows traffic, crowds and wind as they change. Voice model: knows what a voice sounds like and takes out everything else, even noise that never holds still (Light uses less of the computer). Keep voice natural gives the voice back if the model ever takes some of it.", "apps": ["Stage", "Edit"]}, "asah.clearroom": {"id": "asah.clearroom", "code": "CR-27", "name": "Clear Room", "group": "Clean up", "what": "Takes the room's echo off a voice. It hears how long the room rings (or pick the room), and takes out only the late echo: the voice and its first reflections stay, so it still sounds like a person in a place. Amount is the most it ever takes down.", "apps": ["Stage", "Edit"]}, "asah.repair": {"id": "asah.repair", "code": "SR-27", "name": "Sound Repair", "group": "Clean up", "what": "Fixes faults: clicks, mouth clicks, hum, clipped peaks, pops on p and b, breaths, echo, and noise around a voice. Paint over a cough or a phone in the picture of the sound to take it out.", "apps": ["Stage", "Edit"]}, "asah.clean": {"id": "asah.clean", "code": "CU-27", "name": "One-Knob Clean-up", "group": "Clean up", "what": "One knob: rumble, room, \"s\" and level, all at once.", "apps": ["Stage", "Edit"]}, "asah.dereverb": {"id": "asah.dereverb", "code": "QD-27", "name": "Quick De-echo", "group": "Clean up", "what": "A quick, light way to take a room's echo off a voice. For more control, use CR-27 Clear Room.", "apps": ["Stage", "Edit"]}, "asah.gate": {"id": "asah.gate", "code": "GT-27", "name": "Gate", "group": "Clean up", "what": "Quietens the room between words.", "apps": ["Stage", "Edit"]}, "asah.deesser": {"id": "asah.deesser", "code": "DS-27", "name": "De-esser", "group": "Clean up", "what": "Softens sharp \"s\" sounds.", "apps": ["Stage", "Edit"]}, "asah.roomtone": {"id": "asah.roomtone", "code": "RT-27", "name": "Room Tone", "group": "Clean up", "what": "Learns the room's quiet as it plays and fills gaps and hard cuts with it, so edits never drop to dead silence.", "apps": ["Edit"]}, "asah.voice": {"id": "asah.voice", "code": "VC-27", "name": "Vocal Chain", "group": "Voice", "what": "A whole vocal chain in one: clean-up EQ, de-ess, compression, warmth, doubler and reverb. Let it listen and it sets everything for a style.", "apps": ["Stage", "Edit"]}, "asah.even": {"id": "asah.even", "code": "VL-27", "name": "Voice Leveller", "group": "Voice", "what": "Evens out a voice in one go: levels it to the target while someone speaks, holds between words without lifting the room, and catches loud syllables. The voice model hears what's really speech, so a door, a cough or a bang is never levelled as a voice.", "apps": ["Stage", "Edit"]}, "asah.rider": {"id": "asah.rider", "code": "VR-27", "name": "Voice Lift", "group": "Voice", "what": "Rides the voice up and down to a steady level. Gaps and breaths are left alone. It can keep the voice above the music, and write its moves as keyframes.", "apps": ["Stage", "Edit"]}, "asah.tune": {"id": "asah.tune", "code": "PF-27", "name": "Pitch Fix", "group": "Voice", "what": "Pitch correction. It hears each note and moves it to the nearest note of the key at the speed you set; read the notes to see them and drag any one where you want it.", "apps": ["Stage", "Edit"]}, "asah.match": {"id": "asah.match", "code": "MM-27", "name": "Mic Match", "group": "Voice", "what": "Makes this track sound like another mic or room. Pick the track to sound like and Asah learns the difference; Amount sets how far.", "apps": ["Edit"]}, "asah.voicefx": {"id": "asah.voicefx", "code": "CV-27", "name": "Character Voices", "group": "Voice", "what": "Character voices for story and anime edits: phone, radio, walkie-talkie, megaphone, robot, monster and small.", "apps": ["Stage", "Edit"]}, "asah.eq": {"id": "asah.eq", "code": "EQ-27", "name": "EQ", "group": "Tone", "what": "Shape the sound: cut rumble, warm it up, add air.", "apps": ["Stage", "Edit"]}, "asah.dyneq": {"id": "asah.dyneq", "code": "DQ-27", "name": "Dynamic EQ", "group": "Tone", "what": "Tames boomy, harsh or hissy bits only while they happen. Each band turns down only when it gets louder than its threshold.", "apps": ["Stage", "Edit"]}, "asah.passive": {"id": "asah.passive", "code": "VQ-27", "name": "Vintage EQ", "group": "Tone", "what": "Broad, musical lows and highs: warmth and air without harshness. Boost and cut on the lows together gives a tight bottom.", "apps": ["Stage", "Edit"]}, "asah.tubepre": {"id": "asah.tubepre", "code": "TP-27", "name": "Tube Preamp", "group": "Tone", "what": "A valve preamp: warmth that grows as you push the gain. Level brings it back; low and high shelves shape it.", "apps": ["Stage", "Edit"]}, "asah.tape": {"id": "asah.tape", "code": "TW-27", "name": "Tape Warmth", "group": "Tone", "what": "Tape warmth: soft saturation, the low bump and soft top of tape at that speed, wow and flutter, and a little hiss if you like.", "apps": ["Stage", "Edit"]}, "asah.saturation": {"id": "asah.saturation", "code": "WM-27", "name": "Warmth", "group": "Tone", "what": "Warmth and grit.", "apps": ["Stage", "Edit"]}, "asah.compressor": {"id": "asah.compressor", "code": "CP-27", "name": "Compressor", "group": "Dynamics", "what": "Evens the level: loud bits come down.", "apps": ["Stage", "Edit"]}, "asah.fet": {"id": "asah.fet", "code": "FC-27", "name": "Fast Compressor", "group": "Dynamics", "what": "A fast compressor with grit. Turn the input up to compress more; the output brings the level back. \"All\" bites hardest.", "apps": ["Stage", "Edit"]}, "asah.opto": {"id": "asah.opto", "code": "SL-27", "name": "Smooth Leveller", "group": "Dynamics", "what": "A smooth leveller: Peak reduction for how much, Gain to bring it back, Limit for a firmer hold. Ignore the lows stops bass and pops making it pump; Emphasis lets bright sounds drive it harder (a gentle de-ess); Mix keeps some of the untouched sound under it. Lovely after the FC-27 Fast Compressor on a voice.", "apps": ["Stage", "Edit"]}, "asah.bus": {"id": "asah.bus", "code": "MG-27", "name": "Mix Glue", "group": "Dynamics", "what": "Mix glue: a smooth compressor for a bus or the whole mix. Auto release lets go quickly after a hit and slowly after a long push.", "apps": ["Stage", "Edit"]}, "asah.punch": {"id": "asah.punch", "code": "HS-27", "name": "Hit Shaper", "group": "Dynamics", "what": "Shapes hits: Attack makes the start of each hit stronger or softer, Sustain makes what rings after longer or shorter.", "apps": ["Stage", "Edit"]}, "asah.limiter": {"id": "asah.limiter", "code": "LM-27", "name": "Limiter", "group": "Dynamics", "what": "A ceiling the sound never goes past.", "apps": ["Stage", "Edit"]}, "asah.reverb": {"id": "asah.reverb", "code": "RV-27", "name": "Reverb", "group": "Space", "what": "A room or hall behind the sound.", "apps": ["Stage", "Edit"]}, "asah.plate": {"id": "asah.plate", "code": "PR-27", "name": "Plate Reverb", "group": "Space", "what": "A lush plate reverb: bright, dense and smooth. Size, decay, pre-delay, damping, width, low and high cut.", "apps": ["Stage", "Edit"]}, "asah.delay": {"id": "asah.delay", "code": "EC-27", "name": "Echo", "group": "Space", "what": "Echoes that repeat and fade.", "apps": ["Stage", "Edit"]}, "asah.ducker": {"id": "asah.ducker", "code": "MD-27", "name": "Music Dip", "group": "Mix", "what": "Dips this sound while a voice is talking.", "apps": ["Stage", "Edit"]}, "asah.master": {"id": "asah.master", "code": "FN-27", "name": "Finisher", "group": "Mix", "what": "A one-click finish: tone, three-band compression, width with the lows in the middle, and a limiter that checks between samples. \"Finish the mix\" sets Push for -14 LUFS.", "apps": ["Stage", "Edit"]}};
+  const cards = [...document.querySelectorAll('.pl')], q = document.getElementById('plFind'), count = document.getElementById('plCount'), none = document.getElementById('plNone');
+  let group = 'All';
+  function filter() {
+    const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
+    for (const c of cards) { const ok = (group === 'All' || c.dataset.group === group) && words.every((w) => c.dataset.find.includes(w)); c.hidden = !ok; if (ok) n++; }
+    count.textContent = n === cards.length ? 'All ' + n + ' plugins' : n + ' of ' + cards.length + ' plugins';
+    none.hidden = n > 0;
+    document.querySelectorAll('.pl-sec').forEach((sec) => { sec.hidden = !sec.querySelector('.pl:not([hidden])'); });
+  }
+  document.querySelectorAll('.chips button').forEach((b) => b.addEventListener('click', () => {
+    group = b.dataset.g; document.querySelectorAll('.chips button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); filter();
+  }));
+  q.addEventListener('input', filter);
+  const d = document.getElementById('plD'); let at = '';
+  const shown = () => cards.filter((c) => !c.hidden);
+  function open(id) {
+    const p = DATA[id]; if (!p) return; at = id;
+    d.querySelector('img').src = '/assets/img/plugins/' + id + '.webp'; d.querySelector('img').alt = p.code + ' ' + p.name;
+    d.querySelector('.code').textContent = p.code; d.querySelector('h2').textContent = p.name; d.querySelector('p').textContent = p.what;
+    d.querySelector('.meta').innerHTML = '';
+    for (const t of [p.group].concat(p.apps.map((a) => 'In Asah ' + a))) { const s = document.createElement('span'); s.textContent = t; d.querySelector('.meta').append(s); }
+    if (!d.open) d.showModal();
+    history.replaceState(null, '', '#' + p.code.toLowerCase());
+  }
+  function step(k) { const s = shown(), i = s.findIndex((c) => c.dataset.id === at); if (s.length) open(s[(i + k + s.length) % s.length].dataset.id); }
+  cards.forEach((c) => c.addEventListener('click', () => open(c.dataset.id)));
+  d.querySelector('.x').addEventListener('click', () => d.close());
+  d.querySelector('[data-k="-1"]').addEventListener('click', () => step(-1));
+  d.querySelector('[data-k="1"]').addEventListener('click', () => step(1));
+  d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+  d.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  d.addEventListener('close', () => history.replaceState(null, '', location.pathname));
+  const h = location.hash.slice(1); if (h) { const p = Object.values(DATA).find((x) => x.code.toLowerCase() === h); if (p) open(p.id); }
+  filter();
+})();
+</script>
+<script src="/assets/site.js"></script>
+</body>
+</html>
