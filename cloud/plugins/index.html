@@ -47,6 +47,28 @@ dialog.pl-d::backdrop { background: rgba(0,0,0,0.6); backdrop-filter: blur(6px);
 .pl-d .meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
 .pl-d .meta span { padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); font-size: 13px; color: var(--ink2); }
 .pl-d .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.hear { margin: 0 0 22px; padding: 16px 18px 12px; border: 1px solid var(--line); border-radius: 16px; background: #17181D; }
+.hr-top { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.hr-play { height: 38px; padding: 0 18px; border: 0; border-radius: 19px; background: #9EE3E3; color: #0A0B0E; font: 700 14px Inter, system-ui, sans-serif; cursor: pointer; }
+.hr-play[aria-pressed="true"] { background: #FFFFFF; }
+.hr-play:disabled { opacity: 0.7; cursor: default; }
+.hr-i { font-size: 11px; }
+.hr-ab { display: inline-flex; padding: 3px; border-radius: 19px; background: #0E0F12; border: 1px solid var(--line); }
+.hr-ab button { height: 30px; padding: 0 14px; border: 0; border-radius: 15px; background: none; color: var(--ink2); font: 600 13px Inter, system-ui, sans-serif; cursor: pointer; }
+.hr-ab button[aria-pressed="true"] { background: #2A2C33; color: #FFFFFF; }
+.hr-say { color: var(--ink2); font-size: 14px; }
+.hr-knobs { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 14px 0 4px; }
+.hk { display: grid; justify-items: center; width: 84px; }
+.hk-dial { width: 64px; height: 64px; border-radius: 50%; cursor: ns-resize; touch-action: none; outline: none; }
+.hk-dial:focus-visible { box-shadow: 0 0 0 2px #9EE3E3; }
+.hk-dial svg { display: block; width: 64px; height: 64px; }
+.hk-t { fill: none; stroke: rgba(255,255,255,0.12); stroke-width: 4; stroke-linecap: round; }
+.hk-f { fill: none; stroke: #9EE3E3; stroke-width: 4; stroke-linecap: round; }
+.hk-c { fill: #2A2C33; stroke: rgba(255,255,255,0.08); }
+.hk-i { stroke: #FFFFFF; stroke-width: 3; stroke-linecap: round; }
+.hk-v { font-size: 13px; font-weight: 700; color: var(--ink); margin-top: 2px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hk-n { font-size: 12px; color: var(--ink2); text-align: center; }
+.pl-d p.hr-note { font-size: 12.5px; margin: 6px 0 0; color: var(--ink2); opacity: 0.8; }
 .pl-d .x { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(0,0,0,0.55); color: #fff; font-size: 20px; cursor: pointer; }
 .pl-d .nav { margin-left: auto; display: flex; gap: 6px; }
 .pl-d .nav button { height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line); background: none; color: var(--ink); font: inherit; cursor: pointer; }
@@ -184,6 +206,7 @@ dialog.pl-d::backdrop { background: rgba(0,0,0,0.6); backdrop-filter: blur(6px);
   <img src="" alt="" width="680" height="384">
   <div class="in">
     <b class="code"></b><h2></h2><p></p><div class="meta"></div>
+    <div class="hear" id="plHear" hidden></div>
     <div class="row"><a class="btn btn-primary" href="/#signup">Tell me when it&rsquo;s ready</a><div class="nav"><button type="button" data-k="-1">Previous</button><button type="button" data-k="1">Next</button></div></div>
   </div>
 </dialog>
@@ -196,6 +219,7 @@ dialog.pl-d::backdrop { background: rgba(0,0,0,0.6); backdrop-filter: blur(6px);
     <div><b>Company</b><a href="/#signup">Join the list</a><a href="/privacy/">Privacy</a></div>
   </div>
 </footer>
+<script src="/assets/plugin-sound.js"></script>
 <script src="/assets/plugins.js"></script>
 <script src="/assets/site.js"></script>
 </body>

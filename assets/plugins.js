@@ -22,6 +22,7 @@
     d.querySelector('.code').textContent = p.code; d.querySelector('h2').textContent = p.name; d.querySelector('p').textContent = p.what;
     d.querySelector('.meta').innerHTML = '';
     for (const t of [p.group].concat(p.apps.map((a) => 'In Asah ' + a))) { const s = document.createElement('span'); s.textContent = t; d.querySelector('.meta').append(s); }
+    if (window.AsahHear) window.AsahHear.show(document.getElementById('plHear'), id);
     if (!d.open) d.showModal();
     history.replaceState(null, '', '#' + p.code.toLowerCase());
   }
@@ -32,7 +33,7 @@
   d.querySelector('[data-k="1"]').addEventListener('click', () => step(1));
   d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
   d.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
-  d.addEventListener('close', () => history.replaceState(null, '', location.pathname));
+  d.addEventListener('close', () => { history.replaceState(null, '', location.pathname); if (window.AsahHear) window.AsahHear.stop(); });
   const h = location.hash.slice(1); if (h) { const p = Object.values(DATA).find((x) => x.code.toLowerCase() === h); if (p) open(p.id); }
   filter();
 })();
