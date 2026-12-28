@@ -205,7 +205,7 @@ details p { margin: 0 0 18px; color: var(--ink2); }
 
 /* ---- Footer ---- */
 footer { border-top: 1px solid var(--line); padding: 40px 0 56px; color: var(--ink3); font-size: 14px; }
-.foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 24px; }
+.foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 24px; }
 .foot b { display: block; color: var(--ink); margin-bottom: 8px; }
 .foot a { color: var(--ink2); text-decoration: none; display: block; margin: 4px 0; }
 .foot a:hover { color: var(--ink); }

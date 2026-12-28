@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://formsubmit.co https://api.github.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asah Pro: apps for church media teams</title>
 <meta name="description" content="Asah Pro makes Asah Stage, for presenting and live streaming your service, and Asah Edit, which turns one idea into a finished video. Asah Stage launches 1 May 2027; Asah Edit in autumn 2027.">
@@ -190,7 +192,7 @@
           </fieldset>
           <label class="hp" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
           <label class="consent"><input type="checkbox" name="consent" value="yes" required>
-            <span>Email me about Asah Pro launches. I can unsubscribe at any time.</span>
+            <span>Email me about Asah Pro launches. I can unsubscribe at any time. <a href="/privacy/">How we keep your details</a></span>
           </label>
           <span class="err" id="err-consent"></span>
           <button class="btn btn-primary" type="submit" id="submit">Join the early access list</button>
@@ -238,7 +240,7 @@
     <div><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Asah Pro</a>© <span data-year>2026</span> Asah Pro. All rights reserved.</div>
     <div><b>Apps</b><a href="/stage/">Asah Stage</a><a href="/social/">Asah Social</a><a href="/edit/">Asah Edit</a><a href="/meet/">Asah Meet</a><a href="/developer/">Developer beta</a></div>
     <div><b>Support</b><a href="/cloud/">Asah Cloud</a><a href="/#faq">Questions</a><a data-contact href="#">Contact us</a></div>
-    <div><b>Company</b><a href="/#signup">Join the list</a></div>
+    <div><b>Company</b><a href="/#signup">Join the list</a><a href="/privacy/">Privacy</a></div>
   </div>
 </footer>
 <script src="/assets/site.js"></script>

@@ -3,7 +3,10 @@
 /* ====== Settings ====== */
 // Sign-ups are emailed to this address through FormSubmit (formsubmit.co).
 // The first sign-up sends a one-time "Activate form" email there; click it once and sign-ups start arriving.
-const SIGNUP_ENDPOINT = "https://formsubmit.co/ajax/feedback@asahpro.com";
+// FORM_CODE: the random code from FormSubmit's activation email. Once it's here, the address is no longer in
+// the form's code. Leave it empty to keep using the address.
+const FORM_CODE = "";
+const SIGNUP_ENDPOINT = "https://formsubmit.co/ajax/" + (FORM_CODE || "feedback@asahpro.com");
 // Launch moment for the countdown. Change it here if the date moves. Empty hides the countdown.
 const LAUNCH_DATE = "2027-05-01T09:00:00+01:00";
 // Address for "Contact us" links.
@@ -62,6 +65,7 @@ document.querySelectorAll("[data-contact]").forEach(a => {
     return !text;
   }
 
+  const openedAt = Date.now();
   form.addEventListener("submit", async e => {
     e.preventDefault();
     status.textContent = ""; status.className = "status";
@@ -75,6 +79,7 @@ document.querySelectorAll("[data-contact]").forEach(a => {
     ].every(Boolean);
     if (!ok) { const bad = form.querySelector('[aria-invalid="true"]') || form.querySelector('input[name="apps"]'); bad && bad.focus(); return; }
     if (f.website.value) return; // a bot filled the hidden field
+    if (Date.now() - openedAt < 3000) return; // filled in faster than a person can
 
     const data = new FormData();
     data.append("Name", f.name.value.trim());
@@ -88,6 +93,7 @@ document.querySelectorAll("[data-contact]").forEach(a => {
     data.append("_replyto", f.email.value.trim());
     data.append("_template", "table");
     data.append("_captcha", "false");
+    data.append("_honey", f.website.value);   // FormSubmit drops it too if this is ever filled
 
     submit.disabled = true; submit.textContent = "Joining…";
     try {
